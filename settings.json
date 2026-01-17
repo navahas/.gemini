@@ -1,0 +1,44 @@
+{
+  "general": {
+    "vimMode": true,
+    "sessionRetention": {
+      "enabled": true,
+      "maxAge": "14d",
+      "maxCount": 50
+    }
+  },
+  "ui": {
+    "theme": "GitHub",
+    "hideBanner": true,
+    "footer": {
+      "hideSandboxStatus": true
+    }
+  },
+  "modelConfigs": {
+    "customAliases": {
+      "fast": {
+        "modelConfig": {
+          "model": "gemini-2.0-flash",
+          "generateContentConfig": {
+            "temperature": 0.2,
+            "maxOutputTokens": 4096
+          }
+        }
+      },
+      "deep": {
+        "modelConfig": {
+          "model": "gemini-2.5-pro",
+          "generateContentConfig": {
+            "temperature": 0.2,
+            "maxOutputTokens": 16384
+          }
+        }
+      }
+    }
+  },
+  "security": {
+    "auth": {
+      "selectedType": "oauth-personal"
+    }
+  }
+}
